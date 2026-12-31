@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-fondo-app);
+  color: var(--color-texto);
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Pantalla de error si no inicia la base de datos (main.jsx) */
+.startup-error {
+  padding: 30px;
+}
+
+.startup-error button {
+  margin-top: 10px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: var(--radio-control);
+  background: var(--color-primario);
+  color: white;
+  font-weight: 700;
+}
